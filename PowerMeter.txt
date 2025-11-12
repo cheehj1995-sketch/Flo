@@ -1,0 +1,28 @@
+Below are the steps for my approach on the following assessment.
+
+1. Read up the NEM12 manual for information regarding to 200 & 300 record.
+
+2. Find out what are the data needed from 200 & 300 record.
+
+3. Assume the input data is in CSV format.
+
+4. decided to use C# as the coding language based on proficiency.
+
+5. CSV format separate data by comma, the idea was to read every row and split the data by comma.
+
+6. Notice the data might be in weird format as in the example give, so I did a merging of broken/incomplete row before processing the input.
+
+7. Go thru each row and get the data.
+
+8. First data will decide whether what record it is 200/300, these are what we interested.
+
+9. From 200 record will give us the nmi and  interval length
+
+10. From 300 record we got the consumption data and the interval date
+
+11. Write the sql connection function and sql query statement.
+
+12. Error handling.
+
+13. Note down how many records from input and output.
+
